@@ -3,7 +3,7 @@ import PropTypes from 'prop-types';
 
 export default function App() {
   const [orders, setOrders] = useState(initialData());
-  const [filter, setFilter] = useState('all');
+  const [filter, setFilter] =   ('all');
   
   
   function handleAdd(orderData) {
